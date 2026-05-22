@@ -1,0 +1,31 @@
+# Root IDE and System Files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backend (Spring Boot) Ignored Files
+/backend/target/
+/backend/.mvn/wrapper/maven-wrapper.jar
+/backend/bin/
+/backend/build/
+
+# Frontend (React Vite) Ignored Files
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/pnpm-debug.log*
+/frontend/lerna-debug.log*
+/frontend/*.local
+
+# General Logs & Temporary Files
+*.log
+tmp/
+temp/
